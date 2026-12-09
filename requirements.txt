@@ -1,0 +1,9 @@
+# Core image processing & numerical dependencies
+numpy==2.5.5
+opencv-python==5.1.0.95
+
+# Object detection (YOLO-World in src/detect_components.py)
+ultralytics==8.4.230
+torch==2.15.0
+torchvision==0.29.2
+clip @ git+https://github.com/ultralytics/CLIP.git@7ffa84b3bfa40c42ecc1c77147a855e69cb2dd40

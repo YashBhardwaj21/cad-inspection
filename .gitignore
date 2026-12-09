@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Model weights
+yolov8s-world.pt
+
+# Generated pipeline outputs
+data/output/
