@@ -28,22 +28,6 @@ These are results for the supplied example images, not a general accuracy benchm
 |---|---|---|
 | ![Test image 1 inspection](assets/bg_00_testimage_inspection.png) | ![Test image 2 inspection](assets/bg_00_testimage2_inspection.png) | ![Test image 3 inspection](assets/bg_00_testimage3_inspection.png) |
 
-## Processing overview
-
-```mermaid
-flowchart TD
-    A[Known-good physical reference<br/>BG_00.png] --> C[Fixed fastener coordinates]
-    B[Test photograph] --> D[Extract corresponding local patches]
-    C --> D
-    D --> E[Washer annulus and hex-head regions]
-    E --> F[Compute image evidence<br/>MAD, SSIM, texture, edge density]
-    F --> G[Rule-based component decisions]
-    G --> H[Combine washer and hex-head results]
-    H --> I[Assembly status]
-    I --> J[Annotated image and comparison sheet]
-    I --> K[JSON and HTML reports]
-```
-
 For the algorithm, metrics, decision rules and development history, see [`TECHNICAL.md`](TECHNICAL.md).
 
 ## Visual development assets
